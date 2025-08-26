@@ -1,0 +1,15 @@
+.close-accordion {
+  max-height: 0px;
+  transition: 5s ease;
+}
+.open-accordion {
+  transition: 5s ease;
+}
+.opened-icon {
+  transform: rotate(45deg);
+  transition: 0.5s ease;
+}
+.closed-icon {
+  transform: rotate(0deg);
+  transition: 0.5s ease;
+}

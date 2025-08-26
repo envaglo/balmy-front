@@ -1,0 +1,24 @@
+/* *************************************************************************categories*********************************************************************** */
+.categories-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "item1 item4"
+    "item3 item2";
+}
+@media screen and (min-width: 1024px) {
+  .categories-container {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+      "item1 item2 item4"
+      "item1 item3 item4";
+  }
+}
+.categories-container button:hover {
+  color: var(--new-identity-color);
+}
+.categories-container button:hover svg {
+  scale: 1;
+  transition: 0.5s all;
+  width: auto;
+}

@@ -1,0 +1,46 @@
+.benfits
+  .swiper-horizontal
+  > .benfits
+  .swiper-pagination-bullets
+  .swiper-pagination-bullet,
+.benfits
+  .swiper-pagination-horizontal.swiper-pagination-bullets
+  .swiper-pagination-bullet {
+  border: 1px solid black !important;
+  padding: 2px !important;
+  margin-inline: 10px !important;
+}
+.benfits .swiper-pagination-bullet {
+  background-color: white !important;
+  opacity: 0.9 !important;
+}
+.benfits .swiper-pagination-bullet-active {
+  outline: 1px solid black !important;
+  outline-offset: 3px !important;
+  background-color: black !important;
+}
+.benfits .swiper-button-next,
+.benfits .swiper-button-prev {
+  display: none !important;
+}
+
+@media only screen and (max-width: 992px) {
+  .benfits.swiper {
+    padding-bottom: 50px !important;
+  }
+}
+@media only screen and (min-width: 992.1px) {
+  .benfits .swiper-slide {
+    margin: auto !important;
+  }
+}
+
+@media only screen and (max-width: 460px) {
+
+  .benfits .swiper-slide {
+    max-width: 100% !important;
+    width: 100% !important;
+
+  }
+
+}

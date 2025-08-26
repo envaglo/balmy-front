@@ -1,0 +1,20 @@
+.hero-section button::after {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  bottom: -150%;
+  left: -150%;
+  background-color: var(--new-identity-color);
+  transform: skewX(30deg);
+  transition: 0.5s ease;
+}
+.hero-section button:hover::after {
+  left: -10%;
+  bottom: -10%;
+}
+.hero-section button:hover span,
+.hero-section button:hover svg {
+  color: white;
+  transition: 0.5s ease;
+}

@@ -1,0 +1,41 @@
+.privacy-policy-section {
+  direction: rtl;
+}
+
+.privacy-policy-section > div {
+  margin-top: 20px;
+}
+
+.privacy-policy-section h4 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.privacy-policy-section h5 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+  margin-top: 20px;
+}
+
+.privacy-policy-section p {
+  line-height: 30px;
+  padding: 0 5px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.privacy-policy-section a {
+  color: unset;
+}
+
+.privacy-policy-section ol,
+.privacy-policy-section ul {
+  line-height: 30px;
+  padding: 0 25px;
+  font-size: 16px;
+}
+
+.privacy-policy-section p span {
+  margin-left: 3px;
+}
